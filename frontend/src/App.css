@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px;
+}
+
+header {
+  background: #123d70;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px #00000015;
+}
+
+h2 {
+  color: #123d70;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 16px;
+  background: white;
+  color: #222;
+}
+
+button {
+  background: #123d70;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2464a5;
+}
+
+.eliminar {
+  background: #c62828;
+}
+
+.eliminar:hover {
+  background: #a51e1e;
+}
+
+.tabla {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #dddddd;
+  text-align: left;
+}
+
+th {
+  background: #123d70;
+  color: white;
+}
+
+.mensaje {
+  background: #e3edf8;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  color: #555;
+  padding: 20px;
+}
